@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "breathe",
+  "version": "${version}",
+  "name": "Breathe (Java Port)",
+  "description": "Port Java dari Breathe Add-on by ExterLeo: suara ambient, angin & daun, badai salju/pasir, busa & ombak, rumput/daun Breathe.",
+  "authors": ["ExterLeo (addon asli)"],
+  "icon": "assets/breathe/icon.png",
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.exterleo.breathe.Breathe"],
+    "client": ["com.exterleo.breathe.BreatheClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
